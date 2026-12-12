@@ -4,9 +4,9 @@
   "keywords": [
     "pebble-app"
   ],
-  "name": "jma-weather2",
+  "name": "jma-weather",
   "pebble": {
-    "displayName": "JMA Weather 2",
+    "displayName": "JMA Weather",
     "enableMultiJS": true,
     "messageKeys": [
       "REQUEST",
@@ -37,14 +37,14 @@
           "type": "font",
           "name": "FONT_JP_BOLD_14",
           "file": "fonts/jp-bold.ttf",
-          "characterRegex": "[ -~ぁ-ゖァ-ヶー・：／一-鿿]",
+          "characterRegex": "[ -~\u3041-\u3096\u30a1-\u30f6\u30fc\u30fb\uff1a\uff0f\u4e00-\u9fff]",
           "extended": true
         },
         {
           "type": "font",
           "name": "FONT_JP_BOLD_18",
           "file": "fonts/jp-bold.ttf",
-          "characterRegex": "[ -~ぁ-ゖァ-ヶー・：／一-鿿]",
+          "characterRegex": "[ -~\u3041-\u3096\u30a1-\u30f6\u30fc\u30fb\uff1a\uff0f\u4e00-\u9fff]",
           "extended": true
         },
         {
@@ -57,20 +57,26 @@
           "type": "font",
           "name": "FONT_JP_BOLD_16",
           "file": "fonts/jp-bold.ttf",
-          "characterRegex": "[ -~ぁ-ゖァ-ヶー・：／一-鿿]",
+          "characterRegex": "[ -~\u3041-\u3096\u30a1-\u30f6\u30fc\u30fb\uff1a\uff0f\u4e00-\u9fff]",
           "extended": true
         },
         {
           "type": "font",
           "name": "FONT_NUM_16",
-          "file": "fonts/arialn-bold.ttf",
-          "characterRegex": "[0-9/%C.\\-() >]"
+          "file": "fonts/archivo-narrow-bold.ttf",
+          "characterRegex": "[0-9/%C.\\-() ]"
         },
         {
           "type": "font",
           "name": "FONT_NUM_20",
-          "file": "fonts/arialn-bold.ttf",
-          "characterRegex": "[0-9/%C.\\-() >]"
+          "file": "fonts/archivo-narrow-bold.ttf",
+          "characterRegex": "[0-9/%C.\\-() ]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_NUM_28",
+          "file": "fonts/archivo-narrow-bold.ttf",
+          "characterRegex": "[0-9/%C.\\-() ]"
         }
       ]
     },
@@ -94,7 +100,7 @@
       "flint",
       "gabbro"
     ],
-    "uuid": "821e93cc-1184-45bb-816c-09471747b4b2",
+    "uuid": "74c84f9a-6f51-44d4-adc0-3da1d020d248",
     "watchapp": {
       "watchface": true
     },
@@ -103,5 +109,5 @@
     ]
   },
   "private": true,
-  "version": "1.1.43"
+  "version": "1.1.45"
 }
