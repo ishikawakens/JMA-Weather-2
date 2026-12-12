@@ -1,0 +1,107 @@
+{
+  "author": "Muse",
+  "dependencies": {},
+  "keywords": [
+    "pebble-app"
+  ],
+  "name": "jma-weather2",
+  "pebble": {
+    "displayName": "JMA Weather 2",
+    "enableMultiJS": true,
+    "messageKeys": [
+      "REQUEST",
+      "CODE_TODAY",
+      "CODE_TOMORROW",
+      "MAX_TODAY",
+      "MIN_TOMORROW",
+      "MAX_TOMORROW",
+      "POP_NOW",
+      "POP_NEXT",
+      "LOCSTR",
+      "MIN_TODAY",
+      "LANG",
+      "LOCSTR_JP",
+      "AREASTR",
+      "AREASTR_JP",
+      "INVERT",
+      "POP_TOMORROW",
+      "CUR_TEMP",
+      "CAT2_TOMORROW",
+      "CAT2_TODAY",
+      "BLOCKSTR",
+      "BLOCKSTR_TMR"
+    ],
+    "resources": {
+      "media": [
+        {
+          "type": "font",
+          "name": "FONT_JP_BOLD_14",
+          "file": "fonts/jp-bold.ttf",
+          "characterRegex": "[ -~ぁ-ゖァ-ヶー・：／一-鿿]",
+          "extended": true
+        },
+        {
+          "type": "font",
+          "name": "FONT_JP_BOLD_18",
+          "file": "fonts/jp-bold.ttf",
+          "characterRegex": "[ -~ぁ-ゖァ-ヶー・：／一-鿿]",
+          "extended": true
+        },
+        {
+          "type": "bitmap",
+          "name": "IMAGE_MENU_ICON",
+          "file": "images/menu_icon.png",
+          "menuIcon": true
+        },
+        {
+          "type": "font",
+          "name": "FONT_JP_BOLD_16",
+          "file": "fonts/jp-bold.ttf",
+          "characterRegex": "[ -~ぁ-ゖァ-ヶー・：／一-鿿]",
+          "extended": true
+        },
+        {
+          "type": "font",
+          "name": "FONT_NUM_16",
+          "file": "fonts/arialn-bold.ttf",
+          "characterRegex": "[0-9/%C.\\-() >]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_NUM_20",
+          "file": "fonts/arialn-bold.ttf",
+          "characterRegex": "[0-9/%C.\\-() >]"
+        }
+      ]
+    },
+    "sdkVersion": "3",
+    "usesPermissions": [
+      {
+        "name": "Internet",
+        "parameters": {
+          "domains": [
+            "www.jma.go.jp"
+          ]
+        }
+      }
+    ],
+    "targetPlatforms": [
+      "aplite",
+      "basalt",
+      "chalk",
+      "diorite",
+      "emery",
+      "flint",
+      "gabbro"
+    ],
+    "uuid": "821e93cc-1184-45bb-816c-09471747b4b2",
+    "watchapp": {
+      "watchface": true
+    },
+    "capabilities": [
+      "configurable"
+    ]
+  },
+  "private": true,
+  "version": "1.1.43"
+}
