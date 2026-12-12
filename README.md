@@ -16,3 +16,4 @@ pebble build
 ```
 
 Builds for all seven Pebble platforms (aplite, basalt, chalk, diorite, emery, flint, gabbro) in a single .pbw.
+
